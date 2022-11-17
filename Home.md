@@ -5,7 +5,7 @@ EOF
 
 which expands to an integer constant expression, with type int and a negative value, that
 is returned by several functions to indicate end-of-file, that is, no more input from a
-stream;
+stream.
 ---
 
 putchar
